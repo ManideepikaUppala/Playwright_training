@@ -1,0 +1,223 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: smoke/managecatagorytest.spec.js >> manage category - create edit delete category >> Category all actions test
+- Location: tests/smoke/managecatagorytest.spec.js:13:5
+
+# Error details
+
+```
+Tearing down "loggedInUser" exceeded the test timeout of 30000ms.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6] [cursor=pointer]:
+          - img "logo" [ref=e7]
+          - heading "Learn Automation Courses" [level=1] [ref=e8]
+        - generic [ref=e9]:
+          - button "Cart" [ref=e10] [cursor=pointer]
+          - generic [ref=e11]: Manage
+          - img "menu" [ref=e12] [cursor=pointer]
+          - generic [ref=e13]:
+            - generic [ref=e14]:
+              - text: Learn Automation Courses
+              - img "delete" [ref=e15] [cursor=pointer]
+            - generic [ref=e16]:
+              - link "Home" [ref=e17] [cursor=pointer]:
+                - /url: /
+              - link "Practise" [ref=e19] [cursor=pointer]:
+                - /url: /practise
+              - button "Sign out" [ref=e21] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - heading [level=1] [ref=e25]:
+          - img "manage course" [ref=e26]
+          - text: Manage Courses
+        - generic [ref=e27]:
+          - textbox "Search by course name, instructor name or category" [ref=e28]
+          - combobox [ref=e29]:
+            - option "Name"
+            - option "Instructor Name"
+            - option "Price"
+        - generic [ref=e30]:
+          - button [ref=e31] [cursor=pointer]:
+            - text: Delete Courses
+            - img "delete" [ref=e32]
+          - button [ref=e33] [cursor=pointer]:
+            - text: Activate Courses
+            - img "activate" [ref=e34]
+          - button [ref=e35] [cursor=pointer]:
+            - text: Deactivate Courses
+            - img "deactivate" [ref=e36]
+          - button [ref=e37] [cursor=pointer]:
+            - text: Add New Course
+            - img "add" [ref=e38]
+      - table [ref=e40]:
+        - rowgroup [ref=e41]:
+          - row [ref=e42]:
+            - columnheader [ref=e43]
+            - columnheader "Course Name" [ref=e44]
+            - columnheader "Course Price" [ref=e45]
+            - columnheader "Instructor Name" [ref=e46]
+            - columnheader "Start Date" [ref=e47]
+            - columnheader "End Date" [ref=e48]
+            - columnheader "Active" [ref=e49]
+            - columnheader "Category" [ref=e50]
+            - columnheader "Enroll Count" [ref=e51]
+            - columnheader "Thumbnail" [ref=e52]
+            - columnheader "Download" [ref=e53]
+            - columnheader "Delete" [ref=e54]
+        - rowgroup [ref=e55]:
+          - row [ref=e56]:
+            - cell [ref=e57]
+            - cell "Khóa học âm tiền 1797847964663" [ref=e58]
+            - cell "₹-50000" [ref=e59]
+            - cell "Nguyen Van C" [ref=e61]
+            - cell "12/21/2026" [ref=e62]
+            - cell "1/1/2027" [ref=e63]
+            - cell [ref=e64]:
+              - img "activate" [ref=e65]
+            - cell "JavaScript" [ref=e66]
+            - cell "0" [ref=e67]
+            - cell [ref=e68]:
+              - img "thumbnail" [ref=e69]
+            - cell [ref=e70]:
+              - link [ref=e71] [cursor=pointer]:
+                - /url: https://learn-automation.onrender.com/api/course/thumbnail/6b28fba2ff3519b2dce6a27f
+                - img "download" [ref=e72]
+            - cell [ref=e73]
+          - row [ref=e74]:
+            - cell [ref=e75]
+            - cell "Playwright Masterclass 2027 1797847964663" [ref=e76]
+            - cell "₹1500000" [ref=e77]
+            - cell "Nguyen Van A" [ref=e79]
+            - cell "12/21/2026" [ref=e80]
+            - cell "1/4/2027" [ref=e81]
+            - cell [ref=e82]:
+              - img "activate" [ref=e83]
+            - cell "testing" [ref=e84]
+            - cell "0" [ref=e85]
+            - cell [ref=e86]:
+              - img "thumbnail" [ref=e87]
+            - cell [ref=e88]:
+              - link [ref=e89] [cursor=pointer]:
+                - /url: https://learn-automation.onrender.com/api/course/thumbnail/6b28fb9fff3519b2dce6a264
+                - img "download" [ref=e90]
+            - cell [ref=e91]
+          - row [ref=e92]:
+            - cell [ref=e93]
+            - cell "Khóa học âm tiền 1797757546461" [ref=e94]
+            - cell "₹-50000" [ref=e95]
+            - cell "Nguyen Van C" [ref=e97]
+            - cell "12/20/2026" [ref=e98]
+            - cell "1/1/2027" [ref=e99]
+            - cell [ref=e100]:
+              - img "activate" [ref=e101]
+            - cell "JavaScript" [ref=e102]
+            - cell "0" [ref=e103]
+            - cell [ref=e104]:
+              - img "thumbnail" [ref=e105]
+            - cell [ref=e106]:
+              - link [ref=e107] [cursor=pointer]:
+                - /url: https://learn-automation.onrender.com/api/course/thumbnail/6b279a6dff3519b2dce69b33
+                - img "download" [ref=e108]
+            - cell [ref=e109]
+          - row [ref=e110]:
+            - cell [ref=e111]
+            - cell "Playwright Masterclass 2027 1797757542967" [ref=e112]
+            - cell "₹1500000" [ref=e113]
+            - cell "Nguyen Van A" [ref=e115]
+            - cell "12/20/2026" [ref=e116]
+            - cell "1/4/2027" [ref=e117]
+            - cell [ref=e118]:
+              - img "activate" [ref=e119]
+            - cell "testing" [ref=e120]
+            - cell "0" [ref=e121]
+            - cell [ref=e122]:
+              - img "thumbnail" [ref=e123]
+            - cell [ref=e124]:
+              - link [ref=e125] [cursor=pointer]:
+                - /url: https://learn-automation.onrender.com/api/course/thumbnail/6b279a69ff3519b2dce69b11
+                - img "download" [ref=e126]
+            - cell [ref=e127]
+          - row [ref=e128]:
+            - cell [ref=e129]
+            - cell "Selenium For Web Automation" [ref=e130]
+            - cell "₹1500" [ref=e131]
+            - cell "Mukesh Otwani" [ref=e133]
+            - cell "2/17/2025" [ref=e134]
+            - cell "3/17/2025" [ref=e135]
+            - cell [ref=e136]:
+              - img "activate" [ref=e137]
+            - cell "None" [ref=e138]
+            - cell "0" [ref=e139]
+            - cell [ref=e140]:
+              - img "thumbnail" [ref=e141]
+            - cell [ref=e142]:
+              - link [ref=e143] [cursor=pointer]:
+                - /url: https://learn-automation.onrender.com/api/course/thumbnail/67b2abd3289e9e7395cbd866
+                - img "download" [ref=e144]
+            - cell [ref=e145]
+      - button "Load More" [ref=e146] [cursor=pointer]
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - heading "Learn Automation By Mukesh Otwani" [level=3] [ref=e150]
+        - heading "©2023 All rights reserved" [level=2] [ref=e151]
+      - generic [ref=e152] [cursor=pointer]:
+        - link [ref=e153]:
+          - /url: https://youtube.com/MukeshOtwani
+        - link [ref=e157]:
+          - /url: https://twitter.com/MukeshOtwani
+        - link [ref=e160]:
+          - /url: https://www.linkedin.com/in/mukesh-otwani-93631b99/
+        - link [ref=e163]:
+          - /url: https://www.facebook.com/groups/256655817858291
+  - dialog [active] [ref=e167]:
+    - generic [ref=e168]:
+      - generic [ref=e169]:
+        - generic [ref=e170]: Add New Course
+        - button "Close" [ref=e171] [cursor=pointer]
+      - generic [ref=e172]:
+        - heading "Thumbnail" [level=3] [ref=e173]
+        - button "Choose File" [ref=e174]
+        - heading "Course Name" [level=3] [ref=e175]
+        - textbox [ref=e176]
+        - heading "Description" [level=3] [ref=e177]
+        - textbox [ref=e178]
+        - generic [ref=e179]:
+          - generic [ref=e180]:
+            - heading "Instructor" [level=3] [ref=e181]
+            - textbox [ref=e182]
+          - generic [ref=e183]:
+            - heading "Price" [level=3] [ref=e184]
+            - textbox [ref=e185]: "0"
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - heading "Starts From" [level=3] [ref=e188]
+            - textbox [ref=e191]: 12/21/2026
+          - generic [ref=e192]:
+            - heading "Ends On" [level=3] [ref=e193]
+            - textbox [ref=e196]: 01/21/2027
+        - generic [ref=e198]:
+          - heading "Permanent" [level=3] [ref=e199]
+          - checkbox [ref=e200]
+        - heading "Category" [level=3] [ref=e201]
+        - button [ref=e202] [cursor=pointer]:
+          - generic [ref=e203]:
+            - text: Select Category
+            - img "select category" [ref=e204]
+      - generic [ref=e205]:
+        - button "Cancel" [ref=e206] [cursor=pointer]
+        - button "Save" [ref=e207] [cursor=pointer]
+```

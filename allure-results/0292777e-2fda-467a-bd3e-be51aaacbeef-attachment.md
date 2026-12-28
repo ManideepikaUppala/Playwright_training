@@ -1,0 +1,944 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: smoke/managecatagorytest.spec.js >> manage category - create edit delete category >> Category all actions test
+- Location: tests/smoke/managecatagorytest.spec.js:10:5
+
+# Error details
+
+```
+TypeError: dashboardPage.clickOnManageCategoryButton is not a function
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6] [cursor=pointer]:
+        - img "logo" [ref=e7]
+        - heading "Learn Automation Courses" [level=1] [ref=e8]
+      - generic [ref=e9]:
+        - button "Cart" [ref=e10] [cursor=pointer]
+        - generic [ref=e11]: Manage
+        - img "menu" [ref=e12] [cursor=pointer]
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - text: Learn Automation Courses
+            - img "delete" [ref=e15] [cursor=pointer]
+          - generic [ref=e16]:
+            - link "Home" [ref=e17] [cursor=pointer]:
+              - /url: /
+            - link "Practise" [ref=e19] [cursor=pointer]:
+              - /url: /practise
+            - button "Sign out" [active] [ref=e21] [cursor=pointer]
+  - generic [ref=e24]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Selenium For Web Automation" [level=2] [ref=e30]
+        - paragraph [ref=e31]: Selenium For Web Automation...
+      - generic [ref=e32]:
+        - img "instructor" [ref=e33]
+        - text: Mukesh Otwani
+      - generic [ref=e34]:
+        - img "clock" [ref=e35]
+        - generic [ref=e36]: "Start:"
+        - text: Mon Feb 17 2025
+      - generic [ref=e37]:
+        - img "clock" [ref=e38]
+        - generic [ref=e39]: "Finish:"
+        - text: Mon Mar 17 2025
+      - generic [ref=e40]:
+        - text: "Price:"
+        - generic [ref=e41]: ₹1500
+      - button [ref=e42] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e43]
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - heading "a" [level=2] [ref=e49]
+        - paragraph [ref=e50]: a...
+      - generic [ref=e51]:
+        - img "instructor" [ref=e52]
+        - text: Mukesh Otwani
+      - generic [ref=e53]:
+        - img "clock" [ref=e54]
+        - generic [ref=e55]: "Start:"
+        - text: Wed Dec 02 2026
+      - generic [ref=e56]:
+        - img "clock" [ref=e57]
+        - generic [ref=e58]: "Finish:"
+        - text: Sat Jan 02 2027
+      - generic [ref=e59]:
+        - text: "Price:"
+        - generic [ref=e60]: ₹100
+      - button [ref=e61] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e62]
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - heading "Playwright Masterclass 2026" [level=2] [ref=e68]
+        - paragraph [ref=e69]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e70]:
+        - img "instructor" [ref=e71]
+        - text: Nguyen Van A
+      - generic [ref=e72]:
+        - img "clock" [ref=e73]
+        - generic [ref=e74]: "Start:"
+        - text: Thu Dec 03 2026
+      - generic [ref=e75]:
+        - img "clock" [ref=e76]
+        - generic [ref=e77]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e78]:
+        - text: "Price:"
+        - generic [ref=e79]: ₹1500000
+      - button [ref=e80] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e81]
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - heading "Test Course" [level=2] [ref=e87]
+        - paragraph [ref=e88]: Test Automation...
+      - generic [ref=e89]:
+        - img "instructor" [ref=e90]
+        - text: Bimbo
+      - generic [ref=e91]:
+        - img "clock" [ref=e92]
+        - generic [ref=e93]: "Start:"
+        - text: Mon Dec 07 2026
+      - generic [ref=e94]:
+        - img "clock" [ref=e95]
+        - generic [ref=e96]: "Finish:"
+        - text: Thu Jan 07 2027
+      - generic [ref=e97]:
+        - text: "Price:"
+        - generic [ref=e98]: ₹250
+      - button [ref=e99] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e100]
+    - generic [ref=e104]:
+      - generic [ref=e105]:
+        - heading "Khóa học âm tiền" [level=2] [ref=e106]
+        - paragraph [ref=e107]: Khóa học test...
+      - generic [ref=e108]:
+        - img "instructor" [ref=e109]
+        - text: Nguyen Van C
+      - generic [ref=e110]:
+        - img "clock" [ref=e111]
+        - generic [ref=e112]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e113]:
+        - img "clock" [ref=e114]
+        - generic [ref=e115]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e116]:
+        - text: "Price:"
+        - generic [ref=e117]: ₹-50000
+      - button [ref=e118] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e119]
+    - generic [ref=e123]:
+      - generic [ref=e124]:
+        - heading "Playwright Masterclass 2027" [level=2] [ref=e125]
+        - paragraph [ref=e126]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e127]:
+        - img "instructor" [ref=e128]
+        - text: Nguyen Van A
+      - generic [ref=e129]:
+        - img "clock" [ref=e130]
+        - generic [ref=e131]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e132]:
+        - img "clock" [ref=e133]
+        - generic [ref=e134]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e135]:
+        - text: "Price:"
+        - generic [ref=e136]: ₹1500000
+      - button [ref=e137] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e138]
+    - generic [ref=e142]:
+      - generic [ref=e143]:
+        - heading "aaaaaa" [level=2] [ref=e144]
+        - paragraph [ref=e145]: a...
+      - generic [ref=e146]:
+        - img "instructor" [ref=e147]
+        - text: Nguyen Van A
+      - generic [ref=e148]:
+        - img "clock" [ref=e149]
+        - generic [ref=e150]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e151]:
+        - img "clock" [ref=e152]
+        - generic [ref=e153]: "Finish:"
+        - text: Thu Jan 14 2027
+      - generic [ref=e154]:
+        - text: "Price:"
+        - generic [ref=e155]: ₹-1
+      - button [ref=e156] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e157]
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - heading "Khóa học âm tiền 1797218721091" [level=2] [ref=e163]
+        - paragraph [ref=e164]: Khóa học test...
+      - generic [ref=e165]:
+        - img "instructor" [ref=e166]
+        - text: Nguyen Van C
+      - generic [ref=e167]:
+        - img "clock" [ref=e168]
+        - generic [ref=e169]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e170]:
+        - img "clock" [ref=e171]
+        - generic [ref=e172]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e173]:
+        - text: "Price:"
+        - generic [ref=e174]: ₹-50000
+      - button [ref=e175] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e176]
+    - generic [ref=e180]:
+      - generic [ref=e181]:
+        - heading "Playwright Masterclass 2027 1797218721098" [level=2] [ref=e182]
+        - paragraph [ref=e183]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e184]:
+        - img "instructor" [ref=e185]
+        - text: Nguyen Van A
+      - generic [ref=e186]:
+        - img "clock" [ref=e187]
+        - generic [ref=e188]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e189]:
+        - img "clock" [ref=e190]
+        - generic [ref=e191]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e192]:
+        - text: "Price:"
+        - generic [ref=e193]: ₹1500000
+      - button [ref=e194] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e195]
+    - generic [ref=e199]:
+      - generic [ref=e200]:
+        - heading "Khóa học âm tiền 1797218968602" [level=2] [ref=e201]
+        - paragraph [ref=e202]: Khóa học test...
+      - generic [ref=e203]:
+        - img "instructor" [ref=e204]
+        - text: Nguyen Van C
+      - generic [ref=e205]:
+        - img "clock" [ref=e206]
+        - generic [ref=e207]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e208]:
+        - img "clock" [ref=e209]
+        - generic [ref=e210]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e211]:
+        - text: "Price:"
+        - generic [ref=e212]: ₹-50000
+      - button [ref=e213] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e214]
+    - generic [ref=e218]:
+      - generic [ref=e219]:
+        - heading "Playwright Masterclass 2027 1797221916688" [level=2] [ref=e220]
+        - paragraph [ref=e221]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e222]:
+        - img "instructor" [ref=e223]
+        - text: Nguyen Van A
+      - generic [ref=e224]:
+        - img "clock" [ref=e225]
+        - generic [ref=e226]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e227]:
+        - img "clock" [ref=e228]
+        - generic [ref=e229]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e230]:
+        - text: "Price:"
+        - generic [ref=e231]: ₹1500000
+      - button [ref=e232] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e233]
+    - generic [ref=e237]:
+      - generic [ref=e238]:
+        - heading "Khóa học âm tiền 1797221916688" [level=2] [ref=e239]
+        - paragraph [ref=e240]: Khóa học test...
+      - generic [ref=e241]:
+        - img "instructor" [ref=e242]
+        - text: Nguyen Van C
+      - generic [ref=e243]:
+        - img "clock" [ref=e244]
+        - generic [ref=e245]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e246]:
+        - img "clock" [ref=e247]
+        - generic [ref=e248]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e249]:
+        - text: "Price:"
+        - generic [ref=e250]: ₹-50000
+      - button [ref=e251] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e252]
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - heading "Playwright Masterclass 2027 1797224157234" [level=2] [ref=e258]
+        - paragraph [ref=e259]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e260]:
+        - img "instructor" [ref=e261]
+        - text: Nguyen Van A
+      - generic [ref=e262]:
+        - img "clock" [ref=e263]
+        - generic [ref=e264]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e265]:
+        - img "clock" [ref=e266]
+        - generic [ref=e267]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e268]:
+        - text: "Price:"
+        - generic [ref=e269]: ₹1500000
+      - button [ref=e270] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e271]
+    - generic [ref=e275]:
+      - generic [ref=e276]:
+        - heading "Khóa học âm tiền 1797224157313" [level=2] [ref=e277]
+        - paragraph [ref=e278]: Khóa học test...
+      - generic [ref=e279]:
+        - img "instructor" [ref=e280]
+        - text: Nguyen Van C
+      - generic [ref=e281]:
+        - img "clock" [ref=e282]
+        - generic [ref=e283]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e284]:
+        - img "clock" [ref=e285]
+        - generic [ref=e286]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e287]:
+        - text: "Price:"
+        - generic [ref=e288]: ₹-50000
+      - button [ref=e289] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e290]
+    - generic [ref=e294]:
+      - generic [ref=e295]:
+        - heading "Playwright Masterclass 2027 1797237446403" [level=2] [ref=e296]
+        - paragraph [ref=e297]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e298]:
+        - img "instructor" [ref=e299]
+        - text: Nguyen Van A
+      - generic [ref=e300]:
+        - img "clock" [ref=e301]
+        - generic [ref=e302]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e303]:
+        - img "clock" [ref=e304]
+        - generic [ref=e305]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e306]:
+        - text: "Price:"
+        - generic [ref=e307]: ₹1500000
+      - button [ref=e308] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e309]
+    - generic [ref=e313]:
+      - generic [ref=e314]:
+        - heading "Khóa học âm tiền 1797237447697" [level=2] [ref=e315]
+        - paragraph [ref=e316]: Khóa học test...
+      - generic [ref=e317]:
+        - img "instructor" [ref=e318]
+        - text: Nguyen Van C
+      - generic [ref=e319]:
+        - img "clock" [ref=e320]
+        - generic [ref=e321]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e322]:
+        - img "clock" [ref=e323]
+        - generic [ref=e324]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e325]:
+        - text: "Price:"
+        - generic [ref=e326]: ₹-50000
+      - button [ref=e327] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e328]
+    - generic [ref=e332]:
+      - generic [ref=e333]:
+        - heading "Playwright Masterclass 2027 1797238403134" [level=2] [ref=e334]
+        - paragraph [ref=e335]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e336]:
+        - img "instructor" [ref=e337]
+        - text: Nguyen Van A
+      - generic [ref=e338]:
+        - img "clock" [ref=e339]
+        - generic [ref=e340]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e341]:
+        - img "clock" [ref=e342]
+        - generic [ref=e343]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e344]:
+        - text: "Price:"
+        - generic [ref=e345]: ₹1500000
+      - button [ref=e346] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e347]
+    - generic [ref=e351]:
+      - generic [ref=e352]:
+        - heading "Khóa học âm tiền 1797238404606" [level=2] [ref=e353]
+        - paragraph [ref=e354]: Khóa học test...
+      - generic [ref=e355]:
+        - img "instructor" [ref=e356]
+        - text: Nguyen Van C
+      - generic [ref=e357]:
+        - img "clock" [ref=e358]
+        - generic [ref=e359]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e360]:
+        - img "clock" [ref=e361]
+        - generic [ref=e362]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e363]:
+        - text: "Price:"
+        - generic [ref=e364]: ₹-50000
+      - button [ref=e365] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e366]
+    - generic [ref=e370]:
+      - generic [ref=e371]:
+        - heading "Playwright Masterclass 2027 1797238863888" [level=2] [ref=e372]
+        - paragraph [ref=e373]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e374]:
+        - img "instructor" [ref=e375]
+        - text: Nguyen Van A
+      - generic [ref=e376]:
+        - img "clock" [ref=e377]
+        - generic [ref=e378]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e379]:
+        - img "clock" [ref=e380]
+        - generic [ref=e381]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e382]:
+        - text: "Price:"
+        - generic [ref=e383]: ₹1500000
+      - button [ref=e384] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e385]
+    - generic [ref=e389]:
+      - generic [ref=e390]:
+        - heading "Khóa học âm tiền 1797238865918" [level=2] [ref=e391]
+        - paragraph [ref=e392]: Khóa học test...
+      - generic [ref=e393]:
+        - img "instructor" [ref=e394]
+        - text: Nguyen Van C
+      - generic [ref=e395]:
+        - img "clock" [ref=e396]
+        - generic [ref=e397]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e398]:
+        - img "clock" [ref=e399]
+        - generic [ref=e400]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e401]:
+        - text: "Price:"
+        - generic [ref=e402]: ₹-50000
+      - button [ref=e403] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e404]
+    - generic [ref=e408]:
+      - generic [ref=e409]:
+        - heading "Playwright Masterclass 2027 1797239767433" [level=2] [ref=e410]
+        - paragraph [ref=e411]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e412]:
+        - img "instructor" [ref=e413]
+        - text: Nguyen Van A
+      - generic [ref=e414]:
+        - img "clock" [ref=e415]
+        - generic [ref=e416]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e417]:
+        - img "clock" [ref=e418]
+        - generic [ref=e419]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e420]:
+        - text: "Price:"
+        - generic [ref=e421]: ₹1500000
+      - button [ref=e422] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e423]
+    - generic [ref=e427]:
+      - generic [ref=e428]:
+        - heading "Khóa học âm tiền 1797239768494" [level=2] [ref=e429]
+        - paragraph [ref=e430]: Khóa học test...
+      - generic [ref=e431]:
+        - img "instructor" [ref=e432]
+        - text: Nguyen Van C
+      - generic [ref=e433]:
+        - img "clock" [ref=e434]
+        - generic [ref=e435]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e436]:
+        - img "clock" [ref=e437]
+        - generic [ref=e438]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e439]:
+        - text: "Price:"
+        - generic [ref=e440]: ₹-50000
+      - button [ref=e441] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e442]
+    - generic [ref=e446]:
+      - generic [ref=e447]:
+        - heading "Playwright Masterclass 2027 1797239801385" [level=2] [ref=e448]
+        - paragraph [ref=e449]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e450]:
+        - img "instructor" [ref=e451]
+        - text: Nguyen Van A
+      - generic [ref=e452]:
+        - img "clock" [ref=e453]
+        - generic [ref=e454]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e455]:
+        - img "clock" [ref=e456]
+        - generic [ref=e457]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e458]:
+        - text: "Price:"
+        - generic [ref=e459]: ₹1500000
+      - button [ref=e460] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e461]
+    - generic [ref=e465]:
+      - generic [ref=e466]:
+        - heading "Khóa học âm tiền 1797239802683" [level=2] [ref=e467]
+        - paragraph [ref=e468]: Khóa học test...
+      - generic [ref=e469]:
+        - img "instructor" [ref=e470]
+        - text: Nguyen Van C
+      - generic [ref=e471]:
+        - img "clock" [ref=e472]
+        - generic [ref=e473]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e474]:
+        - img "clock" [ref=e475]
+        - generic [ref=e476]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e477]:
+        - text: "Price:"
+        - generic [ref=e478]: ₹-50000
+      - button [ref=e479] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e480]
+    - generic [ref=e484]:
+      - generic [ref=e485]:
+        - heading "Playwright Masterclass 2027 1797240220491" [level=2] [ref=e486]
+        - paragraph [ref=e487]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e488]:
+        - img "instructor" [ref=e489]
+        - text: Nguyen Van A
+      - generic [ref=e490]:
+        - img "clock" [ref=e491]
+        - generic [ref=e492]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e493]:
+        - img "clock" [ref=e494]
+        - generic [ref=e495]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e496]:
+        - text: "Price:"
+        - generic [ref=e497]: ₹1500000
+      - button [ref=e498] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e499]
+    - generic [ref=e503]:
+      - generic [ref=e504]:
+        - heading "Khóa học âm tiền 1797240221959" [level=2] [ref=e505]
+        - paragraph [ref=e506]: Khóa học test...
+      - generic [ref=e507]:
+        - img "instructor" [ref=e508]
+        - text: Nguyen Van C
+      - generic [ref=e509]:
+        - img "clock" [ref=e510]
+        - generic [ref=e511]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e512]:
+        - img "clock" [ref=e513]
+        - generic [ref=e514]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e515]:
+        - text: "Price:"
+        - generic [ref=e516]: ₹-50000
+      - button [ref=e517] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e518]
+    - generic [ref=e522]:
+      - generic [ref=e523]:
+        - heading "Playwright Masterclass 2027 1797240805191" [level=2] [ref=e524]
+        - paragraph [ref=e525]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e526]:
+        - img "instructor" [ref=e527]
+        - text: Nguyen Van A
+      - generic [ref=e528]:
+        - img "clock" [ref=e529]
+        - generic [ref=e530]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e531]:
+        - img "clock" [ref=e532]
+        - generic [ref=e533]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e534]:
+        - text: "Price:"
+        - generic [ref=e535]: ₹1500000
+      - button [ref=e536] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e537]
+    - generic [ref=e541]:
+      - generic [ref=e542]:
+        - heading "Khóa học âm tiền 1797240806693" [level=2] [ref=e543]
+        - paragraph [ref=e544]: Khóa học test...
+      - generic [ref=e545]:
+        - img "instructor" [ref=e546]
+        - text: Nguyen Van C
+      - generic [ref=e547]:
+        - img "clock" [ref=e548]
+        - generic [ref=e549]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e550]:
+        - img "clock" [ref=e551]
+        - generic [ref=e552]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e553]:
+        - text: "Price:"
+        - generic [ref=e554]: ₹-50000
+      - button [ref=e555] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e556]
+    - generic [ref=e560]:
+      - generic [ref=e561]:
+        - heading "Playwright Masterclass 2027 1797242101159" [level=2] [ref=e562]
+        - paragraph [ref=e563]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e564]:
+        - img "instructor" [ref=e565]
+        - text: Nguyen Van A
+      - generic [ref=e566]:
+        - img "clock" [ref=e567]
+        - generic [ref=e568]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e569]:
+        - img "clock" [ref=e570]
+        - generic [ref=e571]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e572]:
+        - text: "Price:"
+        - generic [ref=e573]: ₹1500000
+      - button [ref=e574] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e575]
+    - generic [ref=e579]:
+      - generic [ref=e580]:
+        - heading "Khóa học âm tiền 1797242103298" [level=2] [ref=e581]
+        - paragraph [ref=e582]: Khóa học test...
+      - generic [ref=e583]:
+        - img "instructor" [ref=e584]
+        - text: Nguyen Van C
+      - generic [ref=e585]:
+        - img "clock" [ref=e586]
+        - generic [ref=e587]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e588]:
+        - img "clock" [ref=e589]
+        - generic [ref=e590]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e591]:
+        - text: "Price:"
+        - generic [ref=e592]: ₹-50000
+      - button [ref=e593] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e594]
+    - generic [ref=e598]:
+      - generic [ref=e599]:
+        - heading "Playwright Masterclass 2027 1797242275880" [level=2] [ref=e600]
+        - paragraph [ref=e601]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e602]:
+        - img "instructor" [ref=e603]
+        - text: Nguyen Van A
+      - generic [ref=e604]:
+        - img "clock" [ref=e605]
+        - generic [ref=e606]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e607]:
+        - img "clock" [ref=e608]
+        - generic [ref=e609]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e610]:
+        - text: "Price:"
+        - generic [ref=e611]: ₹1500000
+      - button [ref=e612] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e613]
+    - generic [ref=e617]:
+      - generic [ref=e618]:
+        - heading "Khóa học âm tiền 1797242278925" [level=2] [ref=e619]
+        - paragraph [ref=e620]: Khóa học test...
+      - generic [ref=e621]:
+        - img "instructor" [ref=e622]
+        - text: Nguyen Van C
+      - generic [ref=e623]:
+        - img "clock" [ref=e624]
+        - generic [ref=e625]: "Start:"
+        - text: Mon Dec 14 2026
+      - generic [ref=e626]:
+        - img "clock" [ref=e627]
+        - generic [ref=e628]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e629]:
+        - text: "Price:"
+        - generic [ref=e630]: ₹-50000
+      - button [ref=e631] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e632]
+    - generic [ref=e636]:
+      - generic [ref=e637]:
+        - heading "Sample Test Course" [level=2] [ref=e638]
+        - paragraph [ref=e639]: Sample Test Automation...
+      - generic [ref=e640]:
+        - img "instructor" [ref=e641]
+        - text: Bimbola
+      - generic [ref=e642]:
+        - img "clock" [ref=e643]
+        - generic [ref=e644]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e645]:
+        - img "clock" [ref=e646]
+        - generic [ref=e647]: "Finish:"
+        - text: Fri Jan 08 2027
+      - generic [ref=e648]:
+        - text: "Price:"
+        - generic [ref=e649]: ₹400
+      - button [ref=e650] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e651]
+    - generic [ref=e655]:
+      - generic [ref=e656]:
+        - heading "Khóa học âm tiền 1797389569735" [level=2] [ref=e657]
+        - paragraph [ref=e658]: Khóa học test...
+      - generic [ref=e659]:
+        - img "instructor" [ref=e660]
+        - text: Nguyen Van C
+      - generic [ref=e661]:
+        - img "clock" [ref=e662]
+        - generic [ref=e663]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e664]:
+        - img "clock" [ref=e665]
+        - generic [ref=e666]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e667]:
+        - text: "Price:"
+        - generic [ref=e668]: ₹-50000
+      - button [ref=e669] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e670]
+    - generic [ref=e674]:
+      - generic [ref=e675]:
+        - heading "Playwright Masterclass 2027 1797389568118" [level=2] [ref=e676]
+        - paragraph [ref=e677]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e678]:
+        - img "instructor" [ref=e679]
+        - text: Nguyen Van A
+      - generic [ref=e680]:
+        - img "clock" [ref=e681]
+        - generic [ref=e682]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e683]:
+        - img "clock" [ref=e684]
+        - generic [ref=e685]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e686]:
+        - text: "Price:"
+        - generic [ref=e687]: ₹1500000
+      - button [ref=e688] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e689]
+    - generic [ref=e693]:
+      - generic [ref=e694]:
+        - heading "Khóa học âm tiền 1797394762876" [level=2] [ref=e695]
+        - paragraph [ref=e696]: Khóa học test...
+      - generic [ref=e697]:
+        - img "instructor" [ref=e698]
+        - text: Nguyen Van C
+      - generic [ref=e699]:
+        - img "clock" [ref=e700]
+        - generic [ref=e701]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e702]:
+        - img "clock" [ref=e703]
+        - generic [ref=e704]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e705]:
+        - text: "Price:"
+        - generic [ref=e706]: ₹-50000
+      - button [ref=e707] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e708]
+    - generic [ref=e712]:
+      - generic [ref=e713]:
+        - heading "Playwright Masterclass 2027 1797394762434" [level=2] [ref=e714]
+        - paragraph [ref=e715]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e716]:
+        - img "instructor" [ref=e717]
+        - text: Nguyen Van A
+      - generic [ref=e718]:
+        - img "clock" [ref=e719]
+        - generic [ref=e720]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e721]:
+        - img "clock" [ref=e722]
+        - generic [ref=e723]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e724]:
+        - text: "Price:"
+        - generic [ref=e725]: ₹1500000
+      - button [ref=e726] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e727]
+    - generic [ref=e731]:
+      - generic [ref=e732]:
+        - heading "Playwright Masterclass 2027 1797395116406" [level=2] [ref=e733]
+        - paragraph [ref=e734]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e735]:
+        - img "instructor" [ref=e736]
+        - text: Nguyen Van A
+      - generic [ref=e737]:
+        - img "clock" [ref=e738]
+        - generic [ref=e739]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e740]:
+        - img "clock" [ref=e741]
+        - generic [ref=e742]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e743]:
+        - text: "Price:"
+        - generic [ref=e744]: ₹1500000
+      - button [ref=e745] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e746]
+    - generic [ref=e750]:
+      - generic [ref=e751]:
+        - heading "Khóa học âm tiền 1797395118267" [level=2] [ref=e752]
+        - paragraph [ref=e753]: Khóa học test...
+      - generic [ref=e754]:
+        - img "instructor" [ref=e755]
+        - text: Nguyen Van C
+      - generic [ref=e756]:
+        - img "clock" [ref=e757]
+        - generic [ref=e758]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e759]:
+        - img "clock" [ref=e760]
+        - generic [ref=e761]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e762]:
+        - text: "Price:"
+        - generic [ref=e763]: ₹-50000
+      - button [ref=e764] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e765]
+    - generic [ref=e769]:
+      - generic [ref=e770]:
+        - heading "Playwright Masterclass 2027 1797395773080" [level=2] [ref=e771]
+        - paragraph [ref=e772]: Khóa học tự động hóa kiểm thử toàn diện nhất....
+      - generic [ref=e773]:
+        - img "instructor" [ref=e774]
+        - text: Nguyen Van A
+      - generic [ref=e775]:
+        - img "clock" [ref=e776]
+        - generic [ref=e777]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e778]:
+        - img "clock" [ref=e779]
+        - generic [ref=e780]: "Finish:"
+        - text: Mon Jan 04 2027
+      - generic [ref=e781]:
+        - text: "Price:"
+        - generic [ref=e782]: ₹1500000
+      - button [ref=e783] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e784]
+    - generic [ref=e788]:
+      - generic [ref=e789]:
+        - heading "Khóa học âm tiền 1797395774983" [level=2] [ref=e790]
+        - paragraph [ref=e791]: Khóa học test...
+      - generic [ref=e792]:
+        - img "instructor" [ref=e793]
+        - text: Nguyen Van C
+      - generic [ref=e794]:
+        - img "clock" [ref=e795]
+        - generic [ref=e796]: "Start:"
+        - text: Wed Dec 16 2026
+      - generic [ref=e797]:
+        - img "clock" [ref=e798]
+        - generic [ref=e799]: "Finish:"
+        - text: Fri Jan 01 2027
+      - generic [ref=e800]:
+        - text: "Price:"
+        - generic [ref=e801]: ₹-50000
+      - button [ref=e802] [cursor=pointer]:
+        - text: Add to Cart
+        - img "right arrow" [ref=e803]
+  - generic [ref=e805]:
+    - generic [ref=e806]:
+      - heading "Learn Automation By Mukesh Otwani" [level=3] [ref=e807]
+      - heading "©2023 All rights reserved" [level=2] [ref=e808]
+    - generic [ref=e809] [cursor=pointer]:
+      - link [ref=e810]:
+        - /url: https://youtube.com/MukeshOtwani
+      - link [ref=e814]:
+        - /url: https://twitter.com/MukeshOtwani
+      - link [ref=e817]:
+        - /url: https://www.linkedin.com/in/mukesh-otwani-93631b99/
+      - link [ref=e820]:
+        - /url: https://www.facebook.com/groups/256655817858291
+```
+
+# Test source
+
+```ts
+  1  | 
+  2  | import {test,expect} from "../../fixture/fixture.js"
+  3  | import {CategoryPage} from "../../Pages/catagorypage.js"
+  4  | import data from "../../data/json/course.json"
+  5  | import {CoursePage} from "../../pages/coursepage.js"
+  6  | 
+  7  | 
+  8  | test.describe("manage category - create edit delete category",()=>{
+  9  |    
+  10 |     test("Category all actions test", async ({page,loggedInUser,dashboardPage,CoursePage})=>
+  11 |     {
+  12 |         //flow - run the test > fixture will be loaded as Hooks browser, context , page , loggedInUser , dashboardPage
+  13 | 
+  14 |         // now we are doing steps
+  15 |        
+  16 |         await dashboardPage.clickOnManageButton();
+> 17 |         await dashboardPage.clickOnManageCategoryButton();
+     |                             ^ TypeError: dashboardPage.clickOnManageCategoryButton is not a function
+  18 |         await CoursePage.clickOnAddNewCourse();
+  19 | 
+  20 |     });
+  21 | 
+  22 | });
+```
